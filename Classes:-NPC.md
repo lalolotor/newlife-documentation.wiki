@@ -1,5 +1,3 @@
-
-# NPC
 ## Extends [Character](./Classes:-Character)
 
 ### Actions
