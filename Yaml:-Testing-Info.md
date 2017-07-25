@@ -16,11 +16,11 @@ A list of [Male NPCs](./Classes:-Male-NPC) that will appear in the scene.
 * `id`
   * This is the name of the variable at which a given NPC will be available at
 * `outfit`
-  * Can take values identical to [`playerOutfit`](#playerOutfit)
+  * Can take values identical to [`playerOutfit`](#playeroutfit)
 
 ## `femaleNpcs`
 A list of [Female NPCs](./Classes:-Female-NPC) that will appear in the scene.
-Members are identical to those of [`maleNpcs`](#maleNpcs)
+Members are identical to those of [`maleNpcs`](#malenpcs)
 
 ## `location`
 * Usually used during sex scenes

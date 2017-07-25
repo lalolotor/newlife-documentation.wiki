@@ -3,7 +3,7 @@
 ## `id`
 **Required**
 
-This is the unique identifier of the action, and is how the action is referenced elsewhere in [`followUpActions`](#followUpActions)
+This is the unique identifier of the action, and is how the action is referenced elsewhere in [`followUpActions`](#followupactions)
 
 ## `shortDesc`
 **Required**
@@ -22,7 +22,7 @@ This is the long description of the action, which is what displays in the descri
 This is the name of the Velocity XML element which contains the text that will be rendered when this action is taken.
 
 ## `followUpActions`
-**Required -- unless [`useDefaultActions`](#useDefaultActions) is specified as true**
+**Required -- unless [`useDefaultActions`](#usedefaultactions) is specified as true**
 
 This is a hash of the actions which can be made after the action is taken.  Each action in the hash may make reference to a function call which resolves to a boolean, determining whether or not the action should appear.  If no function call is specified, the action will always appear.
 
@@ -30,7 +30,7 @@ This is a hash of the actions which can be made after the action is taken.  Each
 This can take a function call that, if true, means that this scene will end after the action is taken.
 
 ## `useDefaultActions`
-This can take a function call that, if true, means that the actions available after this action is taken will be the [`defaultActions`](./Yaml:-Intro#defaultActions)
+This can take a function call that, if true, means that the actions available after this action is taken will be the [`defaultActions`](./Yaml:-Intro#defaultactions)
 
 ## `allowNpcActions`
 This can take a function call that, if true, means that the active male NPC will take an action following this one, from the available [`maleNpcActions`](./Yaml:-Male-Npc-Actions)

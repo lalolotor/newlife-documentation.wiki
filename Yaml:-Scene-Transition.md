@@ -23,7 +23,7 @@ A list of all male NPCs which will be brought from this scene into the next scen
   * The name of the variable of the male NPC to bring into the next scene
 
 ## `femaleNpcs`
-A list of all male NPCs which will be brought from this scene into the next scene.  Members are the same as for [`maleNpcs`](#maleNpcs).
+A list of all male NPCs which will be brought from this scene into the next scene.  Members are the same as for [`maleNpcs`](#malenpcs).
 
 ## `returningId`
 If specified, the scene transition will be a sub-scene, meaning that when the sub-scene ends, the player will be returned to this scene.  Takes an action [`id`](./Yaml:-Action#id) which should be the action the player returns to this scene at
