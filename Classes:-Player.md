@@ -51,10 +51,6 @@
 * `dislikesFigure(`[Male Figure](./Enum:-Male-Figure)`) => boolean`
 * `hasAnxiety() => boolean`
 * `hasTrait(`[Player Trait](./Enum:-Player-Trait)`) => boolean`
-* `isArousalClose() => boolean`
-* `isArousalComfort() => boolean`
-* `isArousalEnjoy() => boolean`
-* `isArousalOrgasm() => boolean`
 * `isBreastsExposed() => boolean`
 * `isDrunk() => boolean`
 * `isExtremeStress() => boolean`
