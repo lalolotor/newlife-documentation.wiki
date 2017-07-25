@@ -30,7 +30,7 @@ This is a hash of the actions which can be made after the action is taken.  Each
 This can take a function call that, if true, means that this scene will end after the action is taken.
 
 ## `useDefaultActions`
-This can take a function call that, if true, means that the actions available after this action is taken will be the [`defaultActions`](./Yaml:-Intro#defaultactions)
+This can take a function call that, if true, means that the actions available after this action is taken will be the [`defaultActions`](./Yaml:-Root#defaultactions)
 
 ## `allowNpcActions`
 This can take a function call that, if true, means that the active male NPC will take an action following this one, from the available [`maleNpcActions`](./Yaml:-Male-Npc-Actions)
