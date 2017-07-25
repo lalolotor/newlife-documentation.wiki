@@ -19,15 +19,15 @@
 ### Getters
 * `getFigure() => String`
 * `getRelationshipNpcDesc() => String`
-* `getShirt() => [Clothing](./Classes-Clothing)`
+* `getShirt() => `[Clothing](./Classes-Clothing)
 * `getTorsoDesc() => String`
-* `getTrousers() => [Clothing](./Classes-Clothing)`
+* `getTrousers() => `[Clothing](./Classes-Clothing)
 
 ### Conditions
-* `dislikesNpcBreasts([Female NPC](./Classes:-Female-NPC)) => boolean`
+* `dislikesNpcBreasts(`[Female NPC](./Classes:-Female-NPC)`) => boolean`
 * `dislikesPlayersBreasts() => boolean`
 * `getHadOrgasm() => boolean`
-* `getLikesBreasts([Female NPC](./Classes:-Female-NPC)) => boolean`
+* `getLikesBreasts(`[Female NPC](./Classes:-Female-NPC)`) => boolean`
 * `hasCondom() => boolean`
 * `isCockExposed() => boolean`
 * `isNpcAttractionAttracted() => boolean`
