@@ -1,5 +1,3 @@
-
-# Scene
 ## Base (doesn't extend anything)
 ## Variable Name: `$scene`
 
