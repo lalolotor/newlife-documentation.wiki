@@ -1,5 +1,3 @@
-
-# Lower Body Clothing
 ## Extends [Clothing](./Classes:-Clothing)
 
 ### Conditions
