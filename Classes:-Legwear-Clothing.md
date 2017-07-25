@@ -1,6 +1,6 @@
 
 # Legwear Clothing
-## Extends [Clothing](Classes:-Clothing)
+## Extends [Clothing](./Classes:-Clothing)
 
 ### Getters
 * `getSingularBasicDesc() => String`
