@@ -1,1 +1,5 @@
-# TODO
+## Values
+* `COLD`
+* `MEAN`
+* `ROM`
+  * Romantic
