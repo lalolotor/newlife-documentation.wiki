@@ -1,8 +1,6 @@
 ## Base (doesn't extend anything)
 
 ### Actions
-#### These are functions that don't return any value, but are used to change the state of the character, such as by increasing alcohol or arousal
-
 * `addAlcoholLarge() => void`
 * `addAlcoholMed() => void`
 * `addAlcoholSmall() => void`
@@ -23,8 +21,6 @@
 * `stripNaked() => void`
 
 ### Getters
-#### These functions return human-readable data from the character
-
 * `getAge() => `[Age](./Enum:-Age)
 * `getDescription() => String`
 * `getEyeColour() => String`
@@ -34,8 +30,6 @@
 * `getSkinColour() => String`
 
 ### Conditions
-#### These functions are used to get conditional information. They return `true` or `false` -- think of this like them saying yes and no
-
 * `isArousalClose() => boolean`
 * `isArousalComfort() => boolean`
 * `isArousalEnjoy() => boolean`
@@ -46,6 +40,4 @@
 * `isVeryDrunk() => boolean`
 
 ### Metadata
-#### These are used for getting data about the core character object
-
 * `getId() => int`
