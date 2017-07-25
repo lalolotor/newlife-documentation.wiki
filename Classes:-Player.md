@@ -32,21 +32,21 @@
 
 ### Getters
 * `getBottomStatus() => String`
-* `getBra() => [Clothing](./clothing.md)`
+* `getBra() => `[Clothing](./Classes:-Clothing)
 * `getBraStatus() => String`
 * `getBreasts() => ???`
 * `getBreastsDesc() => String`
-* `getBtm() => [Lower Body Clothing](./lowerBodyClothing.md)`
+* `getBtm() => `[Lower Body Clothing](./Classes:-Lower-Body-Clothing)
 * `getEyeAdj() => String`
 * `getFigure() => String`
-* `getLegwear() => [Legwear Clothing](./legwearClothing.md)`
+* `getLegwear() => `[Legwear Clothing](./Classes:-Legwear-Clothing)
 * `getMoney() => int`
-* `getPanties() => [Clothing](./clothing.md)`
+* `getPanties() => `[Clothing](./Classes:-Clothing)
 * `getPantiesStatus() => String`
 * `getPregnancyStage() => ???`
 * `getSkill(String) => int`
 * `getStomachDesc() => String`
-* `getTop() => [Upper Body Clothing](./upperBodyClothing.md)`
+* `getTop() => `[Upper Body Clothing](./Classes:-Upper-Body-Clothing)
 * `getTopStatus() => String`
 
 ### Conditions
