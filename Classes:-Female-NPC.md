@@ -5,10 +5,10 @@
 * `haveOrgasm() => void`
 * `putOnLegwear() => void`
 * `removeOnLegwear() => void`
-* `setBottomStatus(String) => void`
-* `setBraStatus(String) => void`
-* `setPantiesStatus(String) => void`
-* `setTopStatus(String) => void`
+* `setBottomStatus(`[Clothing Status](./Enum:-Clothing-Status)`) => void`
+* `setBraStatus(`[Clothing Status](./Enum:-Clothing-Status)`) => void`
+* `setPantiesStatus(`[Clothing Status](./Enum:-Clothing-Status)`) => void`
+* `setTopStatus(`[Clothing Status](./Enum:-Clothing-Status)`) => void`
 * `stripExceptLegwear() => void`
 * `stripNaked() => void`
 
