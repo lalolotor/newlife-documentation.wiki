@@ -1,5 +1,3 @@
-
-# Male NPC
 ## Extends [NPC](./Classes-Npc)
 
 ### Actions
