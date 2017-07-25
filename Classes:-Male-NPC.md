@@ -41,7 +41,7 @@
 * `isWAttractionOk() => boolean`
 * `isWAttractionUnattracted() => boolean`
 * `isWearingCondom() => boolean`
-* `likesBreasts(String) => boolean`
+* `likesBreasts(`[Breasts](./Enum:-Breasts)`) => boolean`
 * `likesPlayersBreasts() => boolean`
 * `testWill(int) => boolean`
 
