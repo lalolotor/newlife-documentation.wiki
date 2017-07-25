@@ -1,5 +1,3 @@
-
-# Character
 ## Base (doesn't extend anything)
 
 ### Actions
