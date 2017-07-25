@@ -15,7 +15,7 @@
 * `wearCondomWithSabotageChance(boolean) => void`
 
 ### Getters
-* `getFigure() => String`
+* `getFigure() => `[Male Figure](./Enum:-Male-Figure)
 * `getRelationshipNpcDesc() => String`
 * `getShirt() => `[Clothing](./Classes-Clothing)
 * `getTorsoDesc() => String`
