@@ -44,4 +44,5 @@
 
 ## Splendid Ostrich's Notes:
 All clothing items can have flags. However, not all flags are applicable to items in every slot. Flags are checked via the clothingitem hasFlag method. You cannot modify a clothing item's flags in a custom scene.
+
 These are the flags that may be relevant in writing. There are a few others, but they're used only to affect game mechanics and shouldn't need to be referenced directly.
