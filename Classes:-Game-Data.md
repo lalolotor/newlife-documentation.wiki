@@ -2,14 +2,14 @@
 ## Variable Name: `$gd` 
 
 ### Actions
-* `addStat(String) => void`
-* `addStat(String, int) => void`
-* `removeGameFlag(String) => void`
-* `setGameFlag(String) => void`
+* `addStat(`[Stat](./Enum:-Stat)`) => void`
+* `addStat(`[Stat](./Enum:-Stat)`, int) => void`
+* `removeGameFlag(`[Game Flag](./Enum:-Game-Flag)`) => void`
+* `setGameFlag(`[Game Flag](./Enum:-Game-Flag)`) => void`
 
 ### Getters
 * `getJobTitle() => String`
-* `getStat(String) => int`
+* `getStat(`[Stat](./Enum:-Stat)`) => int`
 
 ### Conditions
-* `hasGameFlag(String) => boolean`
+* `hasGameFlag(`[Game Flag](./Enum:-Game-Flag)`) => boolean`
