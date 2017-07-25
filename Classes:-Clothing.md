@@ -1,5 +1,3 @@
-
-# Clothing
 ## Base (doesn't extend anything)
 
 ### Getters
