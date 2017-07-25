@@ -2,10 +2,10 @@
 ## Variable Name: `$scene`
 
 ### Actions
-* `addFlag(String) => void`
+* `addFlag(`[Game Flag](./Enum:-Game-Flag)`) => void`
 * `addPossessiveSuffix(String) => void`
 * `addWeightedItem(String, int) => void`
-* `removeFlag(String) => void`
+* `removeFlag(`[Game Flag](./Enum:-Game-Flag)`) => void`
 * `setActiveMaleNpc(`[Male NPC](./Classes:-Male-NPC)`) => void`
 
 ### Getters
@@ -16,7 +16,7 @@
 
 ### Conditions
 * `getHasBed() => boolean`
-* `hasFlag(String) => boolean`
+* `hasFlag(`[Game Flag](./Enum:-Game-Flag)`) => boolean`
 * `isOutside() => boolean`
 
 ### Metadata
