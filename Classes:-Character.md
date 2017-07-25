@@ -25,13 +25,13 @@
 ### Getters
 #### These functions return human-readable data from the character
 
-* `getAge() => string`
-* `getDescription() => string`
-* `getEyeColour() => string`
-* `getHairColour() => string`
-* `getName() => string`
-* `getRace() => string`
-* `getSkinColour() => string`
+* `getAge() => `[Age](./Enum:-Age)
+* `getDescription() => String`
+* `getEyeColour() => String`
+* `getHairColour() => String`
+* `getName() => String`
+* `getRace() => String`
+* `getSkinColour() => String`
 
 ### Conditions
 #### These functions are used to get conditional information. They return `true` or `false` -- think of this like them saying yes and no
@@ -48,4 +48,4 @@
 ### Metadata
 #### These are used for getting data about the core character object
 
-* `getId() => Integer`
+* `getId() => int`
