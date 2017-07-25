@@ -1,1 +1,8 @@
-# TODO
+## Values
+* `LATE_TEENS`
+* `EARLY_TWENTIES`
+* `TWENTIES`
+* `THIRTIES`
+* `FORTIES`
+* `FIFTIES`
+* `OLD`
