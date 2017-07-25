@@ -44,7 +44,7 @@
 * `addWLoveVLarge() => void`
 * `addWLoveVLargeUncapped() => void`
 * `breakup(boolean) => void`
-* `changeRelationshipStatus(String) => void`
+* `changeRelationshipStatus(`[Relationship Status](./Enum:-Relationship-Status)`) => void`
 * `increaseKnowledge(int, int) => void`
 * `reduceEnjoyLarge() => void`
 * `reduceEnjoyMed() => void`
