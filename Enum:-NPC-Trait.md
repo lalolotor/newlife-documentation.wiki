@@ -68,10 +68,6 @@
 * `BAD_DANCER`
   * Opposed to `GOOD_DANCER`.
   * The NPC hates dancing and is terrible at it.
-* `FASHIONABLE`
-  * Male NPC only.
-  * Normal NPCs will never have both this trait and `DULL`, but custom ones can.
-  * Dresses in more fashionable clothes and enjoys it  more if you try to befriend him by taking him clothes shopping.
 * `NO_BEFRIEND`
   * A hidden trait that's usually used to limit special npcs.
 
@@ -133,6 +129,10 @@
   * An 'evil' trait that means he tries to get girls pregnant by underhand means. 
   * His behaviour after depends a bit on other traits. For example, if he also doesn't want kids then he'll try to knock girls up and then run out on them.
   * Normally only appears on NPCs with the `JERK` personality
+* `FASHIONABLE`
+  * Male NPC only.
+  * Normal NPCs will never have both this trait and `DULL`, but custom ones can.
+  * Dresses in more fashionable clothes and enjoys it  more if you try to befriend him by taking him clothes shopping.
 * `REPAIRMAN`
   * Male NPC only.
   * Opposed to `LOWLIFE`, `GYM_JERK` and `SALES_BOSS`.
