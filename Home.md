@@ -2,6 +2,7 @@
 
 ## Defining terms
 
+### Types of member functions:
 * **Actions**
   * These are functions that don't return any value, but are used to change the state of the object, such as by increasing alcohol or arousal of a character.
 * **Getters**
