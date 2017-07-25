@@ -10,6 +10,7 @@
 
 ## Splendid Ostrich's Notes:
 For the PC and female NPCs, retrieved using the getBreasts() method. The related getBreastsDesc() returns a short descriptive string that can be inserted into descriptions. The PC's size increases by one level in the late stages of pregnancy, and returns to normal after birth – this is automatically handled by getBreasts.
+
 Use the male NPC methods likesPlayersBreasts() and dislikesPlayersBreasts() to get a male Npc's opinions on the PC's breasts. This checks the various preference traits for liking small/medium/large breasts. An NPC with no preference trait will return false for both these methods.
 
 There's often cause for unique content or text based on the player or NPC's breast-size, from descriptions when an NPC touches them through to low-self-esteem characters feeling insecure about their size.
