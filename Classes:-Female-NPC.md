@@ -1,6 +1,4 @@
-
-# Female NPC
-## Extends [NPC](./npc.md)
+## Extends [NPC](./Classes:-NPC)
 
 ### Actions
 * `fixClothing() => void`
