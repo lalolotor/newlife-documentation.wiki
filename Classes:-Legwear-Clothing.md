@@ -1,5 +1,3 @@
-
-# Legwear Clothing
 ## Extends [Clothing](./Classes:-Clothing)
 
 ### Getters
