@@ -1,5 +1,3 @@
-
-# Game Data
 ## Base (doesn't extend anything)
 ## Variable Name: `$gd` 
 
