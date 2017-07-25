@@ -14,11 +14,6 @@
   * Opposed to `HATES_CONDOMS` and `IMPREGNATOR`.
   * Prefers to use condoms and is much more likely to put one on without the pc asking.
   * Will also respect her more for asking. More likely for men with nicer personalities or who don't want kids.
-* `VIGOROUS_LOVER`
-  * Male NPC only
-  * The man is much more enthusiastic during sex and can use the 'rough' pace even if he's a nice guy who likes the pc, although his favourite pace is passionate.
-  * Generally a good match for pcs with the passionate lover trait. 
-  * At the moment this is equally likely for all npcs, although that might change in the future.
 * `HANDSOME`
   * Male NPC only
   * Opposed to `UGLY`.
