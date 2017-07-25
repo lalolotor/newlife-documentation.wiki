@@ -1,5 +1,3 @@
-
-# Player
 ## Extends [Character](./Classes:-Character)
 ## Variable Name: `$w`
 
