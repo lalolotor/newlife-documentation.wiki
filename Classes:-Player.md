@@ -42,7 +42,7 @@
 * `getPanties() => `[Clothing](./Classes:-Clothing)
 * `getPantiesStatus() => `[Clothing Status](./Enum:-Clothing-Status)
 * `getPregnancyStage() => `[Pregnancy Stage](./Enum:-Pregnancy-Stage)
-* `getSkill(String) => int`
+* `getSkill(`[Skill](./Enum:-Skill)`) => int`
 * `getStomachDesc() => String`
 * `getTop() => `[Upper Body Clothing](./Classes:-Upper-Body-Clothing)
 * `getTopStatus() => `[Clothing Status](./Enum:-Clothing-Status)
