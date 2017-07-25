@@ -1,7 +1,7 @@
 ## Values:
 * `CHARM`
   * Represents the [PC](./Classes:-Player)'s interpersonal skills and can be checked to see if they do well in a social situation. Low charm could result in a foot-in-mouth situation while high charm could let them avoid an embarrassment or let them convince someone to their point-of-view.
-  * It may be worth combining charm checks with the `isDrunk()` or `isVeryDrunk()` method as a pissed PC might forget their social skills.
+  * It may be worth combining charm checks with the [`isDrunk()`](./Classes:-Player#conditions) or [`isVeryDrunk()`](./Classes:-Player#conditions) method as a pissed PC might forget their social skills.
   * Charm usually should not increase in-scene unless the whole point of the section is training the PC's social skills.
 * `CHILDCARE`
   * Affects how good the PC is at taking care of children. Rarely used directly in-scene but might be worth checking if e.g. you want someone to compliment the PC on being a good parent. Could be increased if a scene involves extensive interaction with children. However, bear in mind that underage characters can only be present in a scene if it's entirely non-sexual. That includes the PC doing sexual things with an adult NPC in their presence or sexualised depictions of things like breastfeeding and childbirth.
@@ -24,9 +24,9 @@
 ## Splendid Ostrich's Notes:
 Skills can be increased by using the relevant methods on the player context object, although skill-training in scenes should usually be rare and limited to small values. NPCs do not have skills.
 
-The method `getSkill(Skill)` will return an int value for the relevant skill.
+The method [`getSkill(Skill)`](./Classes:-Player#getters) will return an int value for the relevant skill.
 
-The maximum skill value is 100 but some traits will limit a character's skill training to lower levels. The method `skillMaxed(Skill)` will return true if a skill has reached its maximum value but it's usually better to check against fixed numeric values and if a character's skill ceiling prevents them from accessing a certain action then that's just a consequence of their trait choices.
+The maximum skill value is 100 but some traits will limit a character's skill training to lower levels. The method [`skillMaxed(Skill)`](./Classes:-Player#conditions) will return true if a skill has reached its maximum value but it's usually better to check against fixed numeric values and if a character's skill ceiling prevents them from accessing a certain action then that's just a consequence of their trait choices.
 
 Skill values can be negative. This is most often seen in `CHARM` and `FEMININITY`, both of which can be significantly negative based on character-creation choices.
 
