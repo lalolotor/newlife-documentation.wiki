@@ -16,17 +16,17 @@
 
 ### Getters
 * `getBottomStatus() => String`
-* `getBra() => [Clothing](./clothing.md)`
+* `getBra() => `[Clothing](./Classes:-Clothing.md)
 * `getBraStatus() => String`
 * `getBreasts() => ???`
-* `getBtm() => [Lower Body Clothing](./lowerBodyClothing.md)`
+* `getBtm() => `[Lower Body Clothing](./Classes:-Lower-Body-Clothing)
 * `getCharType() => String`
 * `getFigure() => String`
-* `getLegwear() => [Legwear Clothing](./legwearClothing.md)`
-* `getPanties() => [Clothing](./clothing.md)`
+* `getLegwear() => `[Legwear Clothing](./Classes:-Legwear-Clothing)
+* `getPanties() => `[Clothing](./Classes:-Clothing.md)
 * `getPantiesStatus() => String`
 * `getRelationshipNpcDesc() => String`
-* `getTop() => [Upper Body Clothing](./upperBodyClothing.md)`
+* `getTop() => `[Upper Body Clothing](./Classes:-Upper-Body-Clothing)
 * `getTopStatus() => String`
 
 ### Conditions
