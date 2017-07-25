@@ -52,13 +52,11 @@
 * `hasAnxiety() => boolean`
 * `hasTrait(`[Player Trait](./Enum:-Player-Trait)`) => boolean`
 * `isBreastsExposed() => boolean`
-* `isDrunk() => boolean`
 * `isExtremeStress() => boolean`
 * `isHighStress() => boolean`
 * `isKnownPregnant() => boolean`
 * `isLactating() => boolean`
 * `isLegwearWorn() => boolean`
-* `isMaxDrunk() => boolean`
 * `isMaxStress() => boolean`
 * `isMum() => boolean`
 * `isOnPill() => boolean`
@@ -67,7 +65,6 @@
 * `isSafe() => boolean`
 * `isSingle() => boolean`
 * `isSkillMaxed(`[Skill](./Enum:-Skill)`) => boolean`
-* `isVeryDrunk() => boolean`
 * `isVirgin() => boolean`
 * `likesFigure(`[Male Figure](./Enum:-Male-Figure)`) => boolean`
 * `testWill(int) => boolean`
