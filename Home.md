@@ -1,10 +1,5 @@
 # Newlife scene framework fan documentation
 
-## Defining terms
-* Class
-  * This is a type of object 
-
-
 ## Languages:
 * [Yaml](https://en.wikipedia.org/wiki/YAML)
 * [Apache Velocity](https://velocity.apache.org/engine/1.7/user-guide.html)
