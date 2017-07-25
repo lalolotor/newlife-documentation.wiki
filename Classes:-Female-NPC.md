@@ -13,19 +13,19 @@
 * `stripNaked() => void`
 
 ### Getters
-* `getBottomStatus() => String`
+* `getBottomStatus() => `[Clothing Status](./Enum:-Clothing-Status)
 * `getBra() => `[Clothing](./Classes:-Clothing.md)
-* `getBraStatus() => String`
-* `getBreasts() => ???`
+* `getBraStatus() => `[Clothing Status](./Enum:-Clothing-Status)
+* `getBreasts() => `[Breasts](./Enum:-Breasts)
 * `getBtm() => `[Lower Body Clothing](./Classes:-Lower-Body-Clothing)
-* `getCharType() => String`
-* `getFigure() => String`
+* `getCharType() => `[Character Type](./Enum:-Character-Type)
+* `getFigure() => `[Female Figure](./Enum:-Female-Figure)
 * `getLegwear() => `[Legwear Clothing](./Classes:-Legwear-Clothing)
 * `getPanties() => `[Clothing](./Classes:-Clothing.md)
-* `getPantiesStatus() => String`
+* `getPantiesStatus() => `[Clothing Status](./Enum:-Clothing-Status)
 * `getRelationshipNpcDesc() => String`
 * `getTop() => `[Upper Body Clothing](./Classes:-Upper-Body-Clothing)
-* `getTopStatus() => String`
+* `getTopStatus() => `[Clothing Status](./Enum:-Clothing-Status)
 
 ### Conditions
 * `isBreastsExposed() => boolean`
