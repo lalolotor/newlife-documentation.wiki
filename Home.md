@@ -1,4 +1,4 @@
-# Newlife scene framework documentation
+# Newlife scene framework fan documentation
 
 ## Defining terms
 
