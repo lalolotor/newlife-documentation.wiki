@@ -6,4 +6,4 @@
 * `getShortDesc() => String`
 
 ### Conditions
-* `hasFlag(String) => boolean`
+* `hasFlag(`[Clothing Flag](./Enum:-Clothing-Flag)`) => boolean`
