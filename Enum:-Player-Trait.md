@@ -18,6 +18,11 @@
 * `CLEVER_HANDS`
 * `SKILLFUL_TONGUE`
 * `FORGETFUL`
+* `OVERACTIVE_IMAGINATION`
+* `SULTRY`
+* `CUTE`
+* `POSH`
+* `DOWN_TO_EARTH`
 
 ## Unknown
 * `CLEAR_HEADED`
@@ -34,8 +39,6 @@
   * Likes Bare Sex
 * `???`
   * Prefers Well-Endowed Men
-* `???`
-  * Overactive Imagination
 * `VIGOROUS_LOVER`
   * Passionate Lover
 * `LIKES_ORAL`
