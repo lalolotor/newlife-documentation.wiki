@@ -1,4 +1,4 @@
 ## Extends [Clothing](./Classes:-Clothing)
 
 ### Getters
-* `getTopType() => String`
+* `getTopType() => `[Top Type](./Enum:-Top-Type)
