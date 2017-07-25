@@ -92,9 +92,9 @@
 * `setUnContactable() => void`
 
 ### Getters
-* `getBehaviour() => `[NPC Behaviour](Enum:-NPC-Behaviour)
-* `getBehaviourNoFaking() => `[NPC Behaviour](Enum:-NPC-Behaviour)
-* `getPersonality() => `[NPC Personality](Enum:-NPC-Personality)
+* `getBehaviour() => `[NPC Behaviour](./Enum:-NPC-Behaviour)
+* `getBehaviourNoFaking() => `[NPC Behaviour](./Enum:-NPC-Behaviour)
+* `getPersonality() => `[NPC Personality](./Enum:-NPC-Personality)
 * `getRelationshipNpcDesc() => String`
 * `getRelationshipPcDesc() => String`
 
